@@ -1,0 +1,453 @@
+
+/* =====================================
+   PRODUCTS PAGE
+===================================== */
+
+.products-page {
+    width: 100%;
+    min-height: 100%;
+    padding: 35px 30px;
+    background: #FAF8F1;
+    color: #252235;
+}
+
+/* =====================================
+   PAGE HEADING
+===================================== */
+
+.products-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.products-eyebrow {
+    color: #A48632;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.products-heading h1 {
+    margin: 8px 0;
+    font-size: 34px;
+    color: #11101F;
+}
+
+.products-heading p {
+    margin: 0;
+    color: #777481;
+    font-size: 15px;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.product-add-button {
+    background: #C9AA4E;
+    color: #11101F;
+    border: 1px solid #C9AA4E;
+    border-radius: 6px;
+    padding: 13px 23px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.product-add-button:hover {
+    background: #E5CB75;
+    border-color: #E5CB75;
+    transform: translateY(-2px);
+    box-shadow:
+        0 0 8px rgba(201, 170, 78, 0.6),
+        0 0 18px rgba(201, 170, 78, 0.3);
+}
+
+.product-cancel-button {
+    background: #FAF8F1;
+    color: #11101F;
+    border: 1px solid #DDD9D0;
+    border-radius: 6px;
+    padding: 13px 23px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.product-cancel-button:hover {
+    background: #EAE6DA;
+    border-color: #C9AA4E;
+}
+
+/* =====================================
+   MESSAGE
+===================================== */
+
+.product-message {
+    padding: 13px 17px;
+    margin-bottom: 22px;
+    background: #F1EBD8;
+    border-left: 4px solid #C9AA4E;
+    border-radius: 5px;
+    color: #252235;
+    font-size: 14px;
+}
+
+/* =====================================
+   PRODUCT FORM
+===================================== */
+
+.product-form {
+    background: #FFFFFF;
+    padding: 28px;
+    border: 1px solid #DDD9D0;
+    border-top: 4px solid #C9AA4E;
+    border-radius: 9px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 18px rgba(17, 16, 31, 0.06);
+    scroll-margin-top: 20px;
+}
+
+.product-form-heading {
+    margin-bottom: 25px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #E8E4DA;
+}
+
+.product-form-heading span {
+    color: #A48632;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.product-form-heading h2 {
+    margin: 8px 0 0;
+    color: #11101F;
+    font-size: 23px;
+}
+
+/* FORM GRID */
+
+.product-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.product-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.product-form-group label {
+    color: #252235;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.product-form-group input,
+.product-form-group select,
+.product-form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    background: #FAF8F1;
+    border: 1px solid #DDD9D0;
+    border-radius: 5px;
+    color: #252235;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.product-form-group input,
+.product-form-group select {
+    min-height: 45px;
+}
+
+.product-form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.product-form-group input::placeholder,
+.product-form-group textarea::placeholder {
+    color: #A5A1A8;
+}
+
+.product-form-group input:focus,
+.product-form-group select:focus,
+.product-form-group textarea:focus {
+    border-color: #C9AA4E;
+    box-shadow: 0 0 0 3px rgba(201, 170, 78, 0.15);
+    background: #FFFFFF;
+}
+
+.product-full-width {
+    grid-column: 1 / -1;
+}
+
+/* FORM ACTIONS */
+
+.product-form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #E8E4DA;
+}
+
+/* =====================================
+   PRODUCT TABLE CARD
+===================================== */
+
+.product-table-card {
+    width: 100%;
+    background: #FFFFFF;
+    border: 1px solid #DDD9D0;
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(17, 16, 31, 0.06);
+}
+
+/* TABLE HEADING */
+
+.product-table-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 23px 25px;
+    border-bottom: 1px solid #E8E4DA;
+}
+
+.product-table-heading h2 {
+    margin: 0 0 7px;
+    font-size: 20px;
+    color: #11101F;
+}
+
+.product-table-heading p {
+    margin: 0;
+    color: #777481;
+    font-size: 13px;
+}
+
+.product-count {
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: #F1EBD8;
+    color: #8C7028;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* =====================================
+   TABLE
+===================================== */
+
+.product-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.products-data-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+    background: #FFFFFF;
+}
+
+.products-data-table thead {
+    background: #11101F;
+}
+
+.products-data-table th {
+    padding: 17px 16px;
+    color: #FAF8F1;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+    border: none;
+}
+
+.products-data-table td {
+    padding: 17px 16px;
+    color: #252235;
+    font-size: 14px;
+    border-bottom: 1px solid #E8E4DA;
+    white-space: nowrap;
+}
+
+.products-data-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.products-data-table tbody tr:nth-child(even) {
+    background: #FCFBF7;
+}
+
+.products-data-table tbody tr:hover {
+    background: #F4F0E4;
+}
+
+.products-data-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.product-name-cell {
+    font-weight: 600;
+    color: #11101F !important;
+}
+
+.product-sku {
+    background: #F1EBD8;
+    color: #806722;
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.product-selling-price {
+    font-weight: 700;
+    color: #806722 !important;
+}
+
+/* QUANTITY */
+
+.quantity-normal {
+    display: inline-block;
+    min-width: 30px;
+    text-align: center;
+    color: #252235;
+    font-weight: 600;
+}
+
+.quantity-low {
+    display: inline-block;
+    min-width: 30px;
+    text-align: center;
+    padding: 5px 9px;
+    border-radius: 4px;
+    background: #F8E7E4;
+    color: #A33C36;
+    font-weight: 700;
+}
+
+/* =====================================
+   ACTION BUTTONS
+===================================== */
+
+.product-action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.product-edit-button,
+.product-delete-button {
+    padding: 8px 13px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.product-edit-button {
+    background: #F1EBD8;
+    border: 1px solid #C9AA4E;
+    color: #806722;
+}
+
+.product-edit-button:hover {
+    background: #C9AA4E;
+    color: #11101F;
+    box-shadow: 0 0 10px rgba(201, 170, 78, 0.4);
+    transform: translateY(-2px);
+}
+
+.product-delete-button {
+    background: #FFFFFF;
+    border: 1px solid #C47B76;
+    color: #A33C36;
+}
+
+.product-delete-button:hover {
+    background: #A33C36;
+    border-color: #A33C36;
+    color: #FFFFFF;
+    box-shadow: 0 0 10px rgba(163, 60, 54, 0.3);
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   EMPTY STATE
+===================================== */
+
+.product-empty {
+    padding: 35px !important;
+    text-align: center;
+    color: #777481 !important;
+    font-size: 14px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+    .products-page {
+        padding: 25px 20px;
+    }
+
+    .product-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-full-width {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .products-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .products-heading h1 {
+        font-size: 28px;
+    }
+
+    .product-form {
+        padding: 20px;
+    }
+
+    .product-table-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .product-form-actions {
+        flex-direction: column;
+    }
+
+    .product-form-actions button {
+        width: 100%;
+    }
+}
+
+.product-form {
+    scroll-margin-top: 25px;
+}

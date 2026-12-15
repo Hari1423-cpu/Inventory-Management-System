@@ -1,0 +1,24 @@
+
+# React frontend
+inventory-frontend/node_modules/
+inventory-frontend/dist/
+inventory-frontend/.env
+inventory-frontend/.env.*
+
+# Spring Boot backend
+inventory-backend/target/
+inventory-backend/.env
+
+# Java generated files
+*.class
+
+# IDE files
+.vscode/
+.idea/
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
