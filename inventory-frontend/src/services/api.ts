@@ -1,5 +1,5 @@
 
-const BASE_URL = import.meta.env.VITE_API_BASE_URL;
+const BASE_URL = "https://inventory-production-ed571b61.up.railway.app/api";
 
 // Common API function: includes the admin session cookie
 async function apiFetch(url: string, options: RequestInit = {}) {
