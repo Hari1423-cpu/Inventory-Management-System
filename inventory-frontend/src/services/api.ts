@@ -1,5 +1,5 @@
 
-const BASE_URL = "http://localhost:8899/api";
+const BASE_URL = import.meta.env.VITE_API_BASE_URL;
 
 // Common API function: includes the admin session cookie
 async function apiFetch(url: string, options: RequestInit = {}) {
